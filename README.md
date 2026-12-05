@@ -39,10 +39,42 @@ exceptional scoring performances are difficult to predict
 direction accuracy is measured against historacl average
 
 
-Run the project
-1. Open the project notebook
-2. Run the cells in order
-Downloaded season csvs are reused
+## How to Run
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/TPhan506/NBA-player-Prediction.git
+cd NBA-player-Prediction
+```
+
+2. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Open `NBA.ipynb` using Jupyter Notebook or Visual Studio Code.
+
+4. Run all notebook cells in order.
+
+The historical NBA datasets are automatically downloaded using `nba_api` and stored in the local `data/` directory. Previously downloaded datasets are reused.
+
+## Project Structure
+
+- `NBA.ipynb` — Main machine learning pipeline, including data collection, preprocessing, feature engineering, model training, predictions, and evaluation.
+- `requirements.txt` — Required Python packages.
+- `README.md` — Project overview, instructions, results, and limitations.
+
+## Dependencies
+
+- Python
+- pandas
+- NumPy
+- scikit-learn
+- nba_api
+- Matplotlib
+- Jupyter Notebook
 
 Future improvements
 Incorporate information avaiable before games about player availability and expected roles
